@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101712" />
+    <meta name="description" content="A quiet walk through the borderlands of Highmere. Explore a hand-built medieval valley." />
+    <title>Highmere — The Borderlands</title>
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="world" aria-label="First-person view of the Highmere valley"></canvas>
+      <div class="vignette"></div>
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">✦</span><div><strong>HIGHMERE</strong><small>THE BORDERLANDS</small></div></div>
+        <div class="chapter"><span class="live-dot"></span> THE OLD KINGDOM <i></i> 04:38 PM</div>
+        <button class="sound-button" id="soundToggle" aria-label="Toggle ambience">♫ <span>AMBIENCE</span></button>
+      </header>
+      <section class="location-card"><span class="eyebrow">THE NORTHERN REACH</span><h1>Greenwater Vale</h1><p>A quiet place at the edge of the world.</p></section>
+      <div class="compass" aria-label="Compass"><span>N</span><div class="compass-line"></div><small id="bearing">N 0°</small></div>
+      <div class="map-card"><div class="map-title">YOUR SURROUNDINGS <span>⌁</span></div><div class="map" id="minimap"><div class="map-river"></div><div class="map-road"></div><span class="map-castle">♜</span><span class="map-village">⌂</span><span class="map-player">▲</span><span class="map-label map-label-castle">KEEP</span><span class="map-label map-label-village">OLD WICK</span></div><div class="map-footer"><span><i class="map-dot"></i> YOU ARE HERE</span><span>1 : 2,400</span></div></div>
+      <div class="quest-card"><span class="quest-icon">⌖</span><div><small>FREE ROAM</small><strong>Follow the river north</strong><span>Or find your own way.</span></div></div>
+      <div class="interaction" id="interaction"><span class="keycap">E</span> <span id="interactionText">Take iron ration</span></div>
+      <div class="crosshair"><span></span></div>
+      <div class="bottom-left"><div class="status-label">VITALITY <span>100</span></div><div class="health-track"><div class="health-fill"></div></div><div class="status-note">A STEADY HEART</div></div>
+      <div class="bottom-center"><div class="key-hint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd><span>MOVE</span></div><div class="key-hint"><kbd>SHIFT</kbd><span>TRAVEL</span></div><div class="key-hint"><kbd>SPACE</kbd><span>JUMP</span></div></div>
+      <div class="bottom-right"><div class="weather"><span>☀</span><div><strong>GOLDEN HOUR</strong><small>12° · CLEAR SKIES</small></div></div><div class="area-name">THE NORTH ROAD <span>—</span> 02</div></div>
+      <div class="start-screen" id="startScreen"><div class="start-crest">✦</div><p class="eyebrow">A BORDERLANDS FIELD JOURNAL</p><h2>Where the old road<br /><em>meets the wild.</em></h2><p class="intro">The valley is yours to wander. Follow the river to the old keep, lose yourself in the pines, or see where the road leads.</p><button id="enterWorld" class="enter-button">ENTER THE VALE <span>→</span></button><div class="start-note">BEST EXPERIENCED WITH A MOUSE &amp; HEADPHONES</div><div class="start-controls">WASD TO WALK <i>·</i> MOUSE TO LOOK <i>·</i> SHIFT TO HURRY</div></div>
+      <div class="toast" id="toast"></div>
+      <div class="loading" id="loading"><span class="loader-mark">✦</span><span>MAKING THE ROAD</span><div class="loading-line"><i></i></div></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
